@@ -11,3 +11,11 @@ validation,BanglishBERT,Positive,543,112,125,21
 validation,BanglishBERT,Negative,85,636,180,12
 validation,BanglishBERT,Neutral,72,170,741,7
 validation,BanglishBERT,Mixed,44,67,29,123
+validation,BanglishBERT full,Positive,619,42,125,15
+validation,BanglishBERT full,Negative,67,594,215,37
+validation,BanglishBERT full,Neutral,67,92,818,13
+validation,BanglishBERT full,Mixed,43,36,49,135
+test,BanglishBERT full,Positive,619,39,122,20
+test,BanglishBERT full,Negative,79,607,202,25
+test,BanglishBERT full,Neutral,97,97,782,15
+test,BanglishBERT full,Mixed,40,31,52,140
