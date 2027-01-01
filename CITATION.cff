@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original datasets and models used in your experiment."
+type: software
+title: "Beyond Feature Representation: Regularization Sensitivity and Model Selection in Bengali–English Code-Mixed Sentiment Analysis"
+authors:
+  - given-names: "Zannatun"
+    family-names: "Nur"
+  - given-names: "Rayan"
+    family-names: "Alam"
+  - given-names: "Tahira"
+    family-names: "Taposhi"
+  - given-names: "Mohammad Sakib"
+    family-names: "Mahmood"
+  - given-names: "Mst. Karniz"
+    family-names: "Fatima"
+  - given-names: "Md. Tareq"
+    family-names: "Hasan"
+  - given-names: "Md. Abdur"
+    family-names: "Rahim"
+license: MIT
+keywords:
+  - BnSentMix
+  - SentNoB
+  - sentiment analysis
+  - code-mixing
+  - regularization
+  - nested cross-validation
+  - BanglishBERT

@@ -1,0 +1,13 @@
+split,model,True class,Positive,Negative,Neutral,Mixed
+test,BoW SVM,Positive,575,63,145,17
+test,BoW SVM,Negative,54,672,172,15
+test,BoW SVM,Neutral,80,146,753,12
+test,BoW SVM,Mixed,36,55,54,118
+test,TF-IDF SVM,Positive,592,64,126,18
+test,TF-IDF SVM,Negative,53,688,160,12
+test,TF-IDF SVM,Neutral,84,150,744,13
+test,TF-IDF SVM,Mixed,33,60,56,114
+validation,BanglishBERT,Positive,543,112,125,21
+validation,BanglishBERT,Negative,85,636,180,12
+validation,BanglishBERT,Neutral,72,170,741,7
+validation,BanglishBERT,Mixed,44,67,29,123
